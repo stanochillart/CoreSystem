@@ -1,0 +1,35 @@
+[English](README.md) · **Slovenčina**
+
+# CoreSystem
+
+### Palubné observatórium tvojho Androidu
+
+**[Stiahnuť](releases/CoreSystem-1.3.0.apk)** · Android 8.0+ · bez účtu · bez reklám
+
+---
+
+Telefón vo vrecku celý deň niečo robí. Je teplý. Batéria padá rýchlejšie ako včera. Miesto zmizlo a nevieš kam. Ty vidíš len obrazovku.
+
+CoreSystem otvorí kokpit.
+
+Pamäť. Procesor. Batéria. Úložisko. Sieť. Aplikácie, ktoré v telefóne sú. Čísla sa rátajú vo vrecku. Nikam neodchádzajú. Tento prístroj nemá dvere na internet.
+
+Pozeráš sa na stroj, ktorý nosíš pri sebe. Prvýkrát ho vidíš v chode.
+
+---
+
+Ukáže stav. Nerozhoduje za teba. Nemaže „odpad“. Neukončuje procesy. Neopravuje telefón.
+
+Žiadny účet. Žiadne reklamy. Žiadny vlastný server. Len okno pod povrch.
+
+---
+
+Pre človeka, ktorý sa pýta, čo jeho telefón teraz robí. Kam zmizlo miesto. Prečo je teplý.
+
+Nie je to antivírus. Nie je to čistič plný sľubov. Ak chceš tri kliknutia a zázrak, toto nie je ten prístroj.
+
+---
+
+**[Stiahnuť CoreSystem](releases/CoreSystem-1.3.0.apk)**
+
+StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
