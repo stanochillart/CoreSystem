@@ -4,7 +4,7 @@
 
 ### Palubné observatórium tvojho Androidu
 
-**[Stiahnuť](releases/CoreSystem-1.3.0.apk)** · Android 8.0+ · bez účtu · bez reklám
+**[Stiahnuť](https://github.com/stanochillart/CoreSystem/releases/download/v1.3.0/CoreSystem-1.3.0.apk)** · Android 8.0+ · bez účtu · bez reklám
 
 ---
 
@@ -30,6 +30,6 @@ Nie je to antivírus. Nie je to čistič plný sľubov. Ak chceš tri kliknutia 
 
 ---
 
-**[Stiahnuť CoreSystem](releases/CoreSystem-1.3.0.apk)**
+**[Stiahnuť CoreSystem](https://github.com/stanochillart/CoreSystem/releases/download/v1.3.0/CoreSystem-1.3.0.apk)**
 
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

@@ -4,7 +4,7 @@
 
 ### An onboard observatory for your Android
 
-**[Download](releases/CoreSystem-1.3.0.apk)** · Android 8.0+ · no account · no ads
+**[Download](https://github.com/stanochillart/CoreSystem/releases/download/v1.3.0/CoreSystem-1.3.0.apk)** · Android 8.0+ · no account · no ads
 
 ---
 
@@ -30,6 +30,6 @@ This is not an antivirus. This is not a cleaner full of promises. If you want th
 
 ---
 
-**[Download CoreSystem](releases/CoreSystem-1.3.0.apk)**
+**[Download CoreSystem](https://github.com/stanochillart/CoreSystem/releases/download/v1.3.0/CoreSystem-1.3.0.apk)**
 
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
