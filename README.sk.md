@@ -1,4 +1,4 @@
-[English](README.md) · **Slovenčina**
+[English](https://stanochillart.github.io/CoreSystem/) · **Slovenčina** · [Čeština](https://stanochillart.github.io/CoreSystem/cs/) · [Polski](https://stanochillart.github.io/CoreSystem/pl/) · [Deutsch](https://stanochillart.github.io/CoreSystem/de/) · [Magyar](https://stanochillart.github.io/CoreSystem/hu/) · [Italiano](https://stanochillart.github.io/CoreSystem/it/) · [Español](https://stanochillart.github.io/CoreSystem/es/) · [日本語](https://stanochillart.github.io/CoreSystem/ja/) · [中文](https://stanochillart.github.io/CoreSystem/zh/)
 
 # CoreSystem
 
