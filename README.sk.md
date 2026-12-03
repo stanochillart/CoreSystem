@@ -32,4 +32,6 @@ Nie je to antivírus. Nie je to čistič plný sľubov. Ak chceš tri kliknutia 
 
 **[Stiahnuť CoreSystem](https://github.com/stanochillart/CoreSystem/releases/download/v1.3.0/CoreSystem-1.3.0.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

@@ -32,4 +32,6 @@ This is not an antivirus. This is not a cleaner full of promises. If you want th
 
 **[Download CoreSystem](https://github.com/stanochillart/CoreSystem/releases/download/v1.3.0/CoreSystem-1.3.0.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
